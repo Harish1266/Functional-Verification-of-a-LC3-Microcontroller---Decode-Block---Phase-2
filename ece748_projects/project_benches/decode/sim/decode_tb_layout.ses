@@ -1,0 +1,108 @@
+<!-- THIS IS TOOL GENERATED SESSION FILE. PLEASE DO NOT MODIFY THIS -->
+<!DOCTYPE visualizer_session>
+<session skip_do_file="0" version="3">
+ <app argc="8">
+  <argv pos="0" value="vsim"/>
+  <argv pos="1" value="+UVM_TESTNAME=test_top"/>
+  <argv pos="2" value="-do"/>
+  <argv pos="3" value="coverage save -onexit test_top_$Sv_Seed.ucdb"/>
+  <argv pos="4" value="-do"/>
+  <argv pos="5" value="set IterationLimit 140000; set NoQuitOnFinish 1; run 0; do viswave.do; run -all; coverage report -details;"/>
+  <argv pos="6" value="+designfile+design.bin"/>
+  <argv pos="7" value="+_sv_debug_+vsim-64-onfinishstop+UVM_TESTNAME=test_top-qwavedb=+signal+transaction+memory=1024+report+parameter+class+assertion+uvm_schematic+msg+classmemory=1024+statictaskfunc-cover-libqrun.out/work-statslogqrun.out/stats_logqrun_opt-appendlog-csession=incr-csessionid=6"/>
+ </app>
+ <window_config>
+  <dockareas bottom="652" left="564" right="1215" top="497"/>
+  <taborder bottom="transcript+" left="files+testbench+structure+" right="streams+"/>
+  <activetab bottom="transcript" left="structure" right="streams" activewindow="transcript"/>
+  <window x="0" dock_location="left" height="888" y="0" type="files" visible="1" width="125" undocked="0"/>
+  <window x="0" dock_location="left" height="888" y="0" type="testbench" visible="1" width="204" undocked="0"/>
+  <window x="0" dock_location="left" height="888" y="0" type="structure" visible="1" width="1386" undocked="0"/>
+  <window x="0" dock_location="right" height="888" y="0" type="streams" visible="1" width="1386" undocked="0"/>
+  <window x="0" dock_location="bottom" y="0" type="transcript" visible="1" undocked="0"/>
+  <window x="2560" dock_location="right" height="1009" y="31" type="rtl" visible="1" width="1920" undocked="0"/>
+  <window x="0" dock_location="top" height="1009" y="0" type="wave" visible="1" width="1920" undocked="1"/>
+  <window x="160" dock_location="bottom" height="616" y="80" type="wave" visible="0" id="1" width="1076" undocked="1"/>
+  <window x="160" dock_location="bottom" height="616" y="80" type="wave" visible="0" id="2" width="1076" undocked="1"/>
+  <window x="0" dock_location="center" path="/mnt/ncsudrive/h/hraju3/ECE748/ece748_projects/project_benches/decode/tb/testbench/hvl_top.sv" y="0" type="source" firstVisibleLine="0" visible="0" undocked="0"/>
+  <window x="0" dock_location="center" path="/mnt/apps/public/COE/mg_apps/questa2023.4/questasim/verilog_src/uvm-1.1d/src/base/uvm_root.svh" y="0" type="source" firstVisibleLine="425" visible="1" id="1" undocked="0"/>
+ </window_config>
+ <wave_file_mgr>
+  <waveFile waveType="0" fileName="/mnt/ncsudrive/h/hraju3/ECE748/ece748_projects/project_benches/decode/sim/qwave.db" tagName="sim"/>
+ </wave_file_mgr>
+ <gui>
+  <main_window visible="1">
+   <srcbrowser instancename="hvl_top" filepath="/mnt/ncsudrive/h/hraju3/ECE748/ece748_projects/project_benches/decode/tb/testbench/hvl_top.sv"/>
+   <sourcetclcommands>
+    <tcl command="src activate source"/>
+    <tcl command="src top 1"/>
+   </sourcetclcommands>
+   <srcbrowser primary="true" filepath="/mnt/apps/public/COE/mg_apps/questa2023.4/questasim/verilog_src/uvm-1.1d/src/base/uvm_root.svh"/>
+   <sourcetclcommands>
+    <tcl command="src activate source1"/>
+    <tcl command="src top 426"/>
+   </sourcetclcommands>
+   <edge_gui cur_selection="AnyEdge"/>
+  </main_window>
+  <watchTower_cur_setting curRadix="2" customDisplayTimeUnitListStr="" curDisplayTimeUnit="-9" curActiveWaveFile="sim" curDisplayTimeUnitStr="1ns">
+   <curTime lowtime="10010" hightime="0"/>
+  </watchTower_cur_setting>
+  <files/>
+  <testbench/>
+  <structure selection="hvl_top"/>
+  <streams/>
+  <transcript/>
+  <wave name="Wave0">
+   <timeunit value="11"/>
+   <frequnit value="2"/>
+   <showdiff value="0"/>
+  </wave>
+ </gui>
+ <wave_mgr sync_time_range="0">
+  <waveWindow justifySignalPath="Right" nameWidth="328" wintype="4" signalHeight="18" displayFileTag="1" displayRadixWithValue="1" showMarkers="1" displayTimeUnitStr="1ns" value_tooltip="0" trackViewToTime="1" displayScopeName="1" snapToEdge="1" displayGlobalView="1" showSecCursor="1" primNudge="1" displayTimeUnit="-9" swapRepresentationOfX="0" displayGrid="0" alignBaseName="0" secNudge="1" waveWidth="1483" displayLeadingZeros="0" valueWidth="64">
+   <window name="Wave0">
+    <timeunit value="11"/>
+    <frequnit value="2"/>
+    <showdiff value="0"/>
+   </window>
+   <viewPort>
+    <beginTime lowtime="0" hightime="0"/>
+    <endTime lowtime="10010" hightime="0"/>
+    <beginViewTime lowtime="0" hightime="0"/>
+    <endViewTime lowtime="10010" hightime="0"/>
+    <beginLastViewTime lowtime="0" hightime="0"/>
+    <endLastViewTime lowtime="10010" hightime="0"/>
+   </viewPort>
+   <primCursor lowtime="10010" hightime="0"/>
+   <secCursor lowtime="0" hightime="0"/>
+   <wavetclcommands>
+    <tcl command="onerror resume&#xa;wave update off&#xa;wave clearselection&#xa;"/>
+    <tcl commandblock="custom radix definitions"></tcl>
+    <tcl command="wave update off"/>
+    <tcl command="wave zoom range 0 10010"/>
+    <tcl command="wave comment {Clock and Reset}"/>
+    <tcl command="wave add hvl_top.dut_top.bus.clk -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hvl_top.dut_top.bus.reset -tag sim -radix hexadecimal"/>
+    <tcl command="wave comment {Interface Signals}"/>
+    <tcl command="wave add hvl_top.dut_top.bus.enable_decode -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hvl_top.dut_top.bus.dout -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hvl_top.dut_top.bus.npc_in -tag sim -radix hexadecimal"/>
+    <tcl command="wave comment {DUT Outputs}"/>
+    <tcl command="wave add hvl_top.dut_top.dut.IR -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hvl_top.dut_top.dut.npc_out -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hvl_top.dut_top.dut.E_Control -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hvl_top.dut_top.dut.W_Control -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hvl_top.dut_top.dut.Mem_Control -tag sim -radix hexadecimal"/>
+    <tcl command="wave comment {Transaction Stream}"/>
+    <tcl command="wave group Transaction -backgroundcolor #004466"/>
+    <tcl command="wave add -group Transaction uvm_test_top.agent.monitor.txn_stream -tag sim -radix string -select"/>
+    <tcl command="wave insertion [expr [wave index insertpoint] + 1]"/>
+    <tcl command="wave update on"/>
+    <tcl command="wave top 0"/>
+    <tcl command=""/>
+   </wavetclcommands>
+  </waveWindow>
+ </wave_mgr>
+ <mem_mgr/>
+ <windows/>
+</session>
